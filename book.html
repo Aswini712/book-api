@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Book API Test</title>
+  <link rel="bookcss" href="book.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Book List Manager</h1>
+
+    <div class="form-section">
+      <input type="number" id="bookId" placeholder="Book ID" />
+      <input type="text" id="bookTitle" placeholder="Book Title" />
+      <input type="text" id="bookAuthor" placeholder="Book Author" />
+      <button onclick="addBook()">Add Book</button>
+    </div>
+
+    <h2>Book List</h2>
+    <ul id="bookList"></ul>
+  </div>
+
+  <script src="book.js"></script>
+</body>
+</html>
